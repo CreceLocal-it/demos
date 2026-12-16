@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-eTavEbl2.js";import{t}from"./index-B9yGKSHV.js";import{t as n}from"./SitePage-BELoX0r1.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`zona:`+e})}export{i as component};

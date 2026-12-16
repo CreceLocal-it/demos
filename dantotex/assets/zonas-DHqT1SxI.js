@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-eTavEbl2.js";import{t}from"./SitePage-BELoX0r1.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`zonas`});export{r as component};
