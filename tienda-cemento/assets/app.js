@@ -1,0 +1,2 @@
+document.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var t='Hola Tienda Cemento, vengo de la página web. Soy '+d.get('n')+' ('+d.get('t')+'). Quiero consultar por: '+d.get('q')+'. '+(d.get('m')||'');window.open('https://wa.me/541134309105?text='+encodeURIComponent(t),'_blank')})});
+var b=document.getElementById('menu'),n=document.getElementById('nav');if(b)b.addEventListener('click',function(){n.classList.toggle('open')});
