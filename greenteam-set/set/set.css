@@ -1,0 +1,178 @@
+/* ===== CAPA "SET DE FILMACIÓN" (prueba 2026-12-18) =====
+   Solo suma movimiento y marcas decorativas. Sin JS o con "menos movimiento" la página es la de siempre. */
+:root {
+  --set-tinta: var(--deep, #0b2210);
+  --set-luz: #fff;
+  --set-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+/* 1. Arranque: la portada entra desde negro (el texto no se toca) */
+html.set .hero.home .hero-bg,
+html.set .hero.home .set-video {
+  animation-name: kb, set-luz;
+  animation-duration: 20s, 1.2s;
+  animation-timing-function: ease-out, ease-out;
+  animation-fill-mode: both, both;
+}
+@keyframes set-luz {
+  from { filter: brightness(0); }
+  to { filter: brightness(1); }
+}
+
+/* 2. Video de portada: encima de la foto de respaldo, debajo del velo y del texto */
+.set-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  opacity: 0;
+  transition: opacity 0.6s;
+  pointer-events: none;
+}
+.set-video.on { opacity: 1; }
+
+/* 3. Visor: marcas en las esquinas, REC y contador de cuadros */
+.set-visor {
+  position: absolute;
+  inset: clamp(12px, 2vw, 26px);
+  z-index: 3;
+  pointer-events: none;
+  color: var(--set-luz);
+  font: 500 11px/1 var(--set-mono);
+  letter-spacing: 0.16em;
+}
+.set-visor i {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 0 solid rgb(255 255 255 / 0.85);
+}
+.set-visor i:nth-child(1) { top: 0; left: 0; border-width: 1.5px 0 0 1.5px; }
+.set-visor i:nth-child(2) { top: 0; right: 0; border-width: 1.5px 1.5px 0 0; }
+.set-visor i:nth-child(3) { bottom: 0; left: 0; border-width: 0 0 1.5px 1.5px; }
+.set-visor i:nth-child(4) { bottom: 0; right: 0; border-width: 0 1.5px 1.5px 0; }
+.set-rec,
+.set-frame {
+  position: absolute;
+  left: 38px;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.5);
+}
+.set-rec { top: 9px; display: flex; align-items: center; gap: 8px; }
+.set-rec::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e5342b;
+  animation: set-rec 1.6s steps(2, jump-none) infinite;
+}
+@keyframes set-rec { 50% { opacity: 0.15; } }
+.set-frame { bottom: 9px; opacity: 0; transition: opacity 0.4s; }
+.set-rodando .set-frame { opacity: 1; }
+@media (max-width: 760px) {
+  .set-visor i { width: 18px; height: 18px; }
+  .set-rec, .set-frame { left: 26px; font-size: 10px; }
+}
+
+/* 4. Disparo: destello suave y foco al aparecer */
+.set-espera { filter: blur(14px); }
+.set-espera.set-disparo { animation: set-disparo 1.15s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes set-disparo {
+  0% { filter: blur(14px) brightness(1); }
+  10% { filter: blur(11px) brightness(2.3); }
+  35% { filter: blur(6px) brightness(1.15); }
+  100% { filter: blur(0) brightness(1); }
+}
+
+/* 5. Marcas de corte en las esquinas al pasar el mouse */
+.set-marcas { position: relative; }
+.set-m {
+  position: absolute;
+  inset: 8px;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  --c: #fff;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / 20px 1px,
+    linear-gradient(var(--c), var(--c)) top left / 1px 20px,
+    linear-gradient(var(--c), var(--c)) top right / 20px 1px,
+    linear-gradient(var(--c), var(--c)) top right / 1px 20px,
+    linear-gradient(var(--c), var(--c)) bottom left / 20px 1px,
+    linear-gradient(var(--c), var(--c)) bottom left / 1px 20px,
+    linear-gradient(var(--c), var(--c)) bottom right / 20px 1px,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px 20px;
+  background-repeat: no-repeat;
+  transition: opacity 0.3s, inset 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.set-marcas:hover > .set-m,
+.set-marcas:focus-visible > .set-m { opacity: 1; inset: 18px; }
+
+/* 6. Zoom lento atado al scroll (usa "scale", así no pisa el desplazamiento de la plantilla) */
+@supports (animation-timeline: view()) {
+  html.set .about .photo img,
+  html.set .zcard img,
+  html.set .gal > button img {
+    animation: set-zoom linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+  }
+}
+@keyframes set-zoom {
+  from { scale: 1.14; }
+  to { scale: 1; }
+}
+
+/* 7. Hoja de contactos: la tira de trabajos con perforaciones y números de cuadro */
+html.set .tira-v {
+  padding: 30px 0;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 14px, rgb(255 255 255 / 0.85) 14px 24px, transparent 24px 38px)
+      top 9px left 0 / 100% 9px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 14px, rgb(255 255 255 / 0.85) 14px 24px, transparent 24px 38px)
+      bottom 9px left 0 / 100% 9px no-repeat,
+    #070b07;
+}
+html.set .tira-in { counter-reset: cuadro; }
+html.set .tira-in > button {
+  position: relative;
+  border-radius: 0;
+  counter-increment: cuadro;
+  outline: 1px solid rgb(255 255 255 / 0.12);
+}
+html.set .tira-in > button::after {
+  content: "GT " counter(cuadro, decimal-leading-zero);
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  z-index: 2;
+  color: var(--acento-claro, #c6e77a);
+  font: 500 10px/1 var(--set-mono);
+  letter-spacing: 0.16em;
+  text-shadow: 0 1px 4px rgb(0 0 0 / 0.7);
+}
+
+/* 8. Obturador entre páginas */
+#setObt { position: fixed; inset: 0; z-index: 95; pointer-events: none; }
+#setObt i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50.5%;
+  background: var(--set-tinta);
+  transform: scaleY(0);
+}
+#setObt i:first-child { top: 0; transform-origin: top; }
+#setObt i:last-child { bottom: 0; transform-origin: bottom; }
+#setObt.go i { animation: set-obt 0.55s cubic-bezier(0.7, 0, 0.3, 1) both; }
+@keyframes set-obt {
+  from { transform: scaleY(1); }
+  to { transform: scaleY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .set-visor, .set-video, #setObt { display: none !important; }
+  .set-espera { filter: none !important; }
+}
