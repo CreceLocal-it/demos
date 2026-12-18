@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-CUDKJEh_.js";import{t}from"./SitePage-Dhy_xcP_.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`galeria`});export{r as component};

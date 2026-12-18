@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-DPwYAoMY.js";import{t}from"./SitePage-CftIANWL.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`galeria`});export{r as component};
