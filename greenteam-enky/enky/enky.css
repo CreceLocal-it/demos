@@ -1,0 +1,49 @@
+/* ===== CAPA "ESTILO ENKY" (prueba 2026-12-18) =====
+   Solo agrega movimiento. No oculta nada antes de que corra el JS: sin JS, con
+   "menos movimiento" o si las librerías no cargan, la página es la misma de siempre. */
+
+/* Lenis (scroll suave) */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* 1. Contador de carga: adaptación del preloader de Enky que no tapa la página */
+.ek-carga { position: fixed; z-index: 90; left: 0; right: 0; top: 0; height: 2px; pointer-events: none; }
+.ek-carga i { display: block; height: 100%; background: var(--ek-color, var(--ed-nude, var(--cta, #c9a28e))); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: transform .25s linear; }
+.ek-carga b { position: absolute; right: 14px; top: 8px; font: 500 11px/1 "DM Mono", ui-monospace, Consolas, monospace; letter-spacing: .12em; color: #fff; mix-blend-mode: difference; }
+.ek-carga.fin { opacity: 0; transition: opacity .6s .3s; }
+
+/* 2. Texto partido: las líneas suben desde una máscara (el H1 no se toca) */
+.ek-linea { padding-bottom: .08em; margin-bottom: -.08em; }
+
+/* 3. Película por scroll (solo en el inicio) */
+.ek-film { position: relative; height: 320vh; background: #0b0909; }
+.ek-film-s { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.ek-film canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ek-film-n::before { content: "Frame "; }
+.ek-film-n { position: absolute; left: clamp(16px, 3vw, 40px); bottom: clamp(16px, 4vh, 36px); margin: 0; color: #f4efea; font: 400 11px/1 "DM Mono", ui-monospace, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.ek-film-b { position: absolute; right: clamp(16px, 3vw, 40px); bottom: clamp(20px, 4vh, 40px); width: min(28vw, 220px); height: 1px; background: rgb(244 239 234 / .25); }
+.ek-film-b i { position: absolute; inset: 0; background: #f4efea; transform-origin: 0 50%; transform: scaleX(0); }
+.ek-film-v { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 50% 45%, transparent 55%, rgb(0 0 0 / .55)); }
+@media (max-width: 760px) { .ek-film { height: 240vh; } }
+
+/* 4. Cursor propio (solo con mouse) */
+html.ek-cursor, html.ek-cursor a, html.ek-cursor button, html.ek-cursor summary { cursor: none; }
+html.ek-cursor input, html.ek-cursor textarea, html.ek-cursor select { cursor: auto; }
+.ek-cur, .ek-aro { position: fixed; z-index: 200; left: 0; top: 0; pointer-events: none; border-radius: 50%; mix-blend-mode: difference; }
+.ek-cur { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: #fff; }
+.ek-aro { width: 40px; height: 40px; margin: -20px 0 0 -20px; border: 1px solid #fff; display: grid; place-items: center; color: #000; font: 500 14px/1 "DM Mono", monospace; transition: width .35s cubic-bezier(.2,.7,.2,1), height .35s cubic-bezier(.2,.7,.2,1), margin .35s cubic-bezier(.2,.7,.2,1), background .25s; }
+.ek-aro.link { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+.ek-aro.foto { width: 84px; height: 84px; margin: -42px 0 0 -42px; background: #fff; }
+.ek-aro span { opacity: 0; transition: opacity .2s; }
+.ek-aro.foto span { opacity: 1; }
+.ek-cur.oculto, .ek-aro.oculto { opacity: 0; }
+
+/* 5. Fotos que se revelan con máscara: reemplaza el "disparo" con desenfoque */
+html.ek-anim .ed-espera, html.ek-anim .ed-espera.ed-disparo { filter: none !important; animation: none !important; }
+.ek-mask { will-change: clip-path, transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ek-carga, .ek-film, .ek-cur, .ek-aro { display: none !important; }
+}
