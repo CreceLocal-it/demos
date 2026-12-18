@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-DOSauzo9.js";import{n as t}from"./index--7y2Ceng.js";import{t as n}from"./SitePage-BDr6xI3Y.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`servicio:`+e})}export{i as component};
