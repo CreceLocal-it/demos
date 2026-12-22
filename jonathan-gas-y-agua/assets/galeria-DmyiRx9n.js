@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-m6Bukntv.js";import{t}from"./SitePage-ByrQpEMl.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`galeria`});export{r as component};

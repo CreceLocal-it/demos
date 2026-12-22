@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-C58mGSmc.js";import{n as t}from"./index-Dwak84it.js";import{t as n}from"./SitePage-Cr-Zei-v.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`servicio:`+e})}export{i as component};
