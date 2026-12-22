@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-BKh3WRDP.js";import{t}from"./SitePage-CkSM6rPH.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`calificanos`});export{r as component};
