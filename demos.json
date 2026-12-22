@@ -43,5 +43,9 @@
   },
   "prueba-resenas": {
     "expira": "2026-12-26T09:00:00-03:00"
+  },
+  "climatizacion-norte": {
+    "expira": "2099-12-31",
+    "nota": "demo permanente de la cuenta de demostración (Mateo, 21/12). Negocio ficticio. Reseñas: Place ID del perfil de CreceLocal. Formulario sin conectar: falta trackingId/projectId de la Plantilla, deriva a WhatsApp"
   }
 }
