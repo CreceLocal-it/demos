@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" width="400" height="112" role="img" aria-label="Ciro SmartGas">
+<circle cx="56" cy="56" r="52" fill="#ffd21f"/>
+<path d="M57 17c4 15 24 25 24 49 0 16-11 28-25 28S31 82 31 66c0-10 5-17 11-22 0 9 5 12 9 12-3-15-1-28 6-39z" fill="#a3101f"/>
+<text x="120" y="68" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="47" fill="#ffffff" letter-spacing="-1">SmartGas</text>
+<text x="123" y="97" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="20" fill="#ffd21f" letter-spacing="7">CIRO</text>
+</svg>
