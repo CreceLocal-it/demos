@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-CwA0kxPX.js";import{r as t}from"./index-By0yJrQ5.js";import{t as n}from"./SitePage-BoKqqDTp.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`blog:`+e})}export{i as component};
