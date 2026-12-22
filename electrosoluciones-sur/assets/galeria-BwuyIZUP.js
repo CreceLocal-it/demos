@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-CQcIhnZ5.js";import{t}from"./SitePage-TUPCoN13.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`galeria`});export{r as component};
