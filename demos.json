@@ -110,5 +110,8 @@
   },
   "auxilio-en-ruta": {
     "expira": "2026-12-31T09:00:00-03:00"
+  },
+  "mecor-servicios": {
+    "expira": "2026-12-31T09:00:00-03:00"
   }
 }
