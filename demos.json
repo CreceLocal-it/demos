@@ -131,5 +131,20 @@
   },
   "auxilio-agata": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-maturi": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "gruas-yayo": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-mecanico-argentina": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-juan": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-juarez": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }

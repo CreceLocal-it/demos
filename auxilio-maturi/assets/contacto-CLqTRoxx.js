@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-qVhnBQSD.js";import{t}from"./SitePage-BTVBp3Tr.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`contacto`});export{r as component};
