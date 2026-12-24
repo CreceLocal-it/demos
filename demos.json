@@ -146,5 +146,20 @@
   },
   "auxilio-juarez": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "gasista-rosario-servicios": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "thor-servicios-integrales": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "servicios-parcero": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "gasista-zavalla": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "cyr-soluciones-integrales": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
