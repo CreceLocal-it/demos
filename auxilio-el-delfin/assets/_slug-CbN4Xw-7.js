@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-lOr77ASt.js";import{n as t}from"./index-fcPEgfmu.js";import{t as n}from"./SitePage-IT9Ia1eO.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`servicio:`+e})}export{i as component};

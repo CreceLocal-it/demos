@@ -116,5 +116,20 @@
   },
   "pdc-detailing": {
     "expira": "2026-12-31T09:00:00-03:00"
+  },
+  "auxilio-grua-taty": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-alexander": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-el-delfin": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-franco": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-agata": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
