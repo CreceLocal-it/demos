@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-IIsp_wo_.js";import{t}from"./index-DxysEqff.js";import{t as n}from"./SitePage-dhboDbjh.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`zona:`+e})}export{i as component};
