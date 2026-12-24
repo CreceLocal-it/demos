@@ -221,5 +221,20 @@
   },
   "auxilio-don-amadeo": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "sebastian-aires": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "servi-hogar-rosario": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "grupo-tecnico": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "cali-service": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "costa-refrigeracion": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }

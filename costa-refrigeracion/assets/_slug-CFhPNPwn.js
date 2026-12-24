@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-CSnU0DwT.js";import{t}from"./index-BFS5WN-c.js";import{t as n}from"./SitePage-CfUley52.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`zona:`+e})}export{i as component};
