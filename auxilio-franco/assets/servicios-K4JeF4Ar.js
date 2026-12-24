@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-Gan9uhv1.js";import{t}from"./SitePage-gY-tgbaB.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`servicios`});export{r as component};
