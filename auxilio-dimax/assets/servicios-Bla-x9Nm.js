@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-CsOSmBUp.js";import{t}from"./SitePage-C-jtkc7p.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`servicios`});export{r as component};

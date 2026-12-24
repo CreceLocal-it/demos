@@ -161,5 +161,20 @@
   },
   "cyr-soluciones-integrales": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "grua-auxilio-24-hs-autopista": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilios-frasinelli": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "zrt-auxilios": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-dimax": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "auxilio-dimma": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
