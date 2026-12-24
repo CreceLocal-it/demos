@@ -176,5 +176,20 @@
   },
   "auxilio-dimma": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "frioprof": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "refrigeracion-emiliano": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "mc-instalaciones": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "hf-refrigeracion-integral": {
+    "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "climafrio-servicios": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
