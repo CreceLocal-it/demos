@@ -1,0 +1,1 @@
+import{m as e}from"./bloques-DlXtpU4x.js";import{t}from"./SitePage-AwsPNvj0.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`zonas`});export{r as component};
