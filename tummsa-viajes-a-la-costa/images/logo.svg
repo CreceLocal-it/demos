@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-label="Grúas Tummsa">
+  <defs>
+    <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd84a"/>
+      <stop offset="1" stop-color="#f5a300"/>
+    </linearGradient>
+    <linearGradient id="azul" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2fa4ff"/>
+      <stop offset="1" stop-color="#1257d6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="38" cy="16" r="9" fill="none" stroke="url(#oro)" stroke-width="7"/>
+  <path d="M38 25 V44 a16 16 0 1 1 -16 16" fill="none" stroke="url(#oro)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M38 25 V44 a16 16 0 1 1 -16 16" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
+  <text x="74" y="33" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-style="italic" font-size="28" fill="#ffffff" letter-spacing="1">GRÚAS</text>
+  <text x="70" y="71" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-style="italic" font-size="38" fill="url(#azul)" letter-spacing="0.5">TUMMSA</text>
+</svg>
