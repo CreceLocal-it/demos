@@ -1,0 +1,1 @@
+import{h as e}from"./bloques-DpVBMQxn.js";import{t}from"./SitePage-Dy402lVM.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`inicio`});export{r as component};
