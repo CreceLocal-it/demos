@@ -1,1 +1,0 @@
-import{v as e}from"./preload-helper-CSBRWMvT.js";import{t}from"./SitePage-RUcEuM3X.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`en/contenedores`});export{r as component};
