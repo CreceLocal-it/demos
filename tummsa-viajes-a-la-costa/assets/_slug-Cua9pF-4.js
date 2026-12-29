@@ -1,1 +1,0 @@
-import{t as e}from"./SitePage-BEWNocm4.js";import{t}from"./index-CX3gk4sW.js";import{g as n}from"./bloques-3mZPMYpk.js";var r=n();function i(){let{slug:n}=t.useParams();return(0,r.jsx)(e,{page:`zona:`+n})}export{i as component};
