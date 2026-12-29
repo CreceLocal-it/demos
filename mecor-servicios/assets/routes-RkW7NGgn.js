@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-CazF1sDO.js";import{t}from"./SitePage-DAcPhhTR.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`inicio`});export{r as component};
