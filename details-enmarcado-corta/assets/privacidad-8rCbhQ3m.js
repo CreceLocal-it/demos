@@ -1,1 +1,0 @@
-import{h as e}from"./bloques-BOXryCyU.js";import{t}from"./SitePage-d5Xy-0UD.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`privacidad`});export{r as component};
