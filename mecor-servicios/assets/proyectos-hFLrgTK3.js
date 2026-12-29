@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-D4RsuSra.js";import{t}from"./SitePage-LGYvagsY.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`proyectos`});export{r as component};

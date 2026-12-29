@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-CK51kXjs.js";import{t}from"./SitePage-BAjy-Ceb.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`galeria`});export{r as component};
