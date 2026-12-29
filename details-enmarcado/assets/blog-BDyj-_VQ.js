@@ -1,0 +1,1 @@
+import{h as e}from"./bloques-BxwUZtGV.js";import{t}from"./SitePage-fVPIExmZ.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`blog`});export{r as component};

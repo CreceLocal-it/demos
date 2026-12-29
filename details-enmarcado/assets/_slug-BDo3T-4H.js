@@ -1,0 +1,1 @@
+import{h as e}from"./bloques-BxwUZtGV.js";import{r as t}from"./index-BfCyGVsO.js";import{t as n}from"./SitePage-fVPIExmZ.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`nota:`+e})}export{i as component};
