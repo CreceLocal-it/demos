@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-BO2ZqNfF.js";import{t}from"./SitePage-DOoLjfph.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`zonas`});export{r as component};
