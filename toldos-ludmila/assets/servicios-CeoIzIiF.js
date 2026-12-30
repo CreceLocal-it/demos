@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-Cli_7HPD.js";import{t}from"./SitePage-DbB7brta.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`servicios`});export{r as component};
