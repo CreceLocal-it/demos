@@ -1,0 +1,1 @@
+import{v as e}from"./preload-helper-C0MuucDa.js";import{t}from"./SitePage-BIqar_vB.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`en/contenedores`});export{r as component};

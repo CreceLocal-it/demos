@@ -1,0 +1,1 @@
+import{v as e}from"./preload-helper-C0MuucDa.js";import{i as t,r as n}from"./index-y59mHx3g.js";import{t as r}from"./SitePage-BIqar_vB.js";var i=e();function a(){let{slug:e}=n.useParams();return(0,i.jsx)(r,{page:t(e)})}export{a as component};
