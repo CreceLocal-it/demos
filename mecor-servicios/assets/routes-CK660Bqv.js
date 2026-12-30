@@ -1,1 +1,0 @@
-import{m as e}from"./bloques-CjN0UbfN.js";import{t}from"./SitePage-BqB7Mkd7.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`inicio`});export{r as component};
