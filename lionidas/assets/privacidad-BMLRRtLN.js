@@ -1,0 +1,1 @@
+import{v as e}from"./preload-helper-ByvEBgaR.js";import{t}from"./SitePage-Bym4Zpb7.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`es/privacidad`});export{r as component};
