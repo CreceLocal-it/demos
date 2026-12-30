@@ -1,0 +1,1 @@
+import{g as e}from"./bloques-Cli_7HPD.js";import{t}from"./SitePage-B9reulfN.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`inicio`});export{r as component};
