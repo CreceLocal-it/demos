@@ -260,5 +260,8 @@
   },
   "electrogenos": {
     "expira": "2027-01-12T09:00:00-03:00"
+  },
+  "pdc-escena-lancha": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
