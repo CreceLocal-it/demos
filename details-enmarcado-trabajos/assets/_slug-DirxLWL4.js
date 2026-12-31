@@ -1,0 +1,1 @@
+import{_ as e}from"./bloques-29WNiHl_.js";import{i as t}from"./index-D16JG2rd.js";import{t as n}from"./SitePage-Dx5ra_dK.js";var r=e();function i(){let{slug:e}=t.useParams();return(0,r.jsx)(n,{page:`nota:`+e})}export{i as component};

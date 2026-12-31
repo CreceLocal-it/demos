@@ -263,5 +263,8 @@
   },
   "pdc-escena-lancha": {
     "expira": "2027-01-07T09:00:00-03:00"
+  },
+  "details-enmarcado-trabajos": {
+    "expira": "2027-01-07T09:00:00-03:00"
   }
 }
